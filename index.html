@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <audio id="customMusic" src="muzika.mp4" loop></audio>
+
+  <div class="radio-screen" id="radioScreen">
+
+    <div class="pixel-room-bg">
+      <div class="pixel-window">
+        <div class="pixel-sun"></div>
+        <div class="pixel-window-frame horizontal"></div>
+        <div class="pixel-window-frame vertical"></div>
+      </div>
+    </div>
+
+    <div class="pixel-desk">
+      <div class="pixel-flowerpot">
+        <div class="flower-plant"></div>
+      </div>
+
+      <div class="pixel-phone" id="pixelPhone"></div>
+
+      <div class="pixel-notebook" id="pixelNotebook"></div>
+
+      <div class="pixel-ashtray">
+        <div class="cigarette"></div>
+      </div>
+    </div>
+
+    <div class="pixel-radio-wrap">
+
+      <div class="pixel-radio" id="radioBody">
+
+        <div class="pixel-antenna">
+          <div class="antenna-ball"></div>
+        </div>
+
+        <div class="radio-header">
+          <span class="pixel-brand">ВЭФ <small>101</small></span>
+        </div>
+
+        <div class="radio-main">
+          <div class="pixel-speaker">
+            <div class="speaker-grid"></div>
+          </div>
+
+          <div class="pixel-magic-eye">
+            <div class="eye-bar left" id="magicEyeL"></div>
+            <div class="eye-bar right" id="magicEyeR"></div>
+          </div>
+        </div>
+
+        <div class="pixel-dial-window">
+          <div class="dial-tape-wrap">
+            <div class="dial-tape" id="dialTape"></div>
+          </div>
+          <div class="dial-needle"></div>
+        </div>
+
+        <div class="pixel-controls">
+
+          <div class="knob-container">
+            <div class="pixel-knob" id="knob">
+              <div class="knob-line"></div>
+            </div>
+            <input type="range" class="tuning-slider" id="tuningSlider" min="0" max="1000" value="80" step="1" />
+          </div>
+
+          <div class="status-panel">
+            <div class="pixel-status-row">
+              <div class="status-dot" id="statusDot"></div>
+              <span class="status-freq" id="statusFreq">87.6 МГц</span>
+            </div>
+            <span class="status-text" id="statusText">ПОИСК СИГНАЛА...</span>
+
+            <div class="pixel-lock-bar" id="lockBarWrap">
+              <div class="lock-fill" id="lockBarFill"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="radio-hint" id="radioHint">
+        [ НАСТРОЙТЕ ЧАСТОТУ ]
+      </div>
+
+    </div>
+  </div>
+
+  <iframe id="game2-iframe" src="game2.html" style="width: 100%; height: 100%; border: none; position: absolute; z-index: 5;"></iframe>
+
+  <div class="grain"></div>
+  <div class="vignette"></div>
+
+  <div class="sky" id="gameSky">
+    <div class="stars" id="stars"></div>
+    <div class="moon"></div>
+    <div class="fog"></div>
+  </div>
+
+  <div class="scene" id="gameScene">
+    <div class="building" id="building">
+      <div class="roof">
+        <div class="roof-edge"></div>
+        <div class="chimney"></div>
+        <div class="chimney chimney--tall"></div>
+      </div>
+      <div class="floors" id="floors"></div>
+      <div class="ground-floor">
+        <div class="entrance">
+          <div class="entrance-door"></div>
+          <div class="entrance-steps"></div>
+        </div>
+        <div class="ground-window"></div>
+        <div class="ground-window"></div>
+        <div class="ground-window"></div>
+        <div class="ground-window"></div>
+      </div>
+    </div>
+    <div class="lamp">
+      <div class="lamp-post"></div>
+      <div class="lamp-head"><div class="lamp-glow"></div></div>
+    </div>
+    <div class="ground"><div class="snow-line"></div></div>
+  </div>
+
+  <div class="hud" id="hud">
+    <span class="hud-label">Свет в окнах:</span>
+    <span class="hud-count" id="count">0</span>
+    <span class="hud-sep">/</span>
+    <span class="hud-total">10</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>```
